@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<!-- Copyright 2026 Umberto Gotti. All rights reserved. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IBFT in a page</title>
+  <!-- What a link to the page shows where it is shared: link previews read
+       this head as it is, running no script, so the canvas tells them nothing. -->
+  <meta name="description" content="A real Rust IBFT implementation running in your browser: dynamic validator sets, snapshots, liars, fault injection, and partitions you draw with the mouse.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="IBFT in a page">
+  <meta property="og:description" content="A real Rust IBFT implementation, live in your browser. Draw a line to partition the validators.">
+  <meta property="og:url" content="https://ibft.umbertogotti.dev/">
+  <meta name="twitter:card" content="summary">
+  <!-- The tab's icon: the proposer, ringed gold as the map rings it, and its validators. -->
+  <link rel="icon" href="/favicon-6d104651f679c5e8.svg" integrity="sha384-Ay5AddcKXE8VnIq71vN2PkWPfLADKYu924GfoMt1yfQZbO2ir4RAp7X1z889yOvd"/>
+  <!-- The page's wasm: built in the hardened web profile and shrunk by wasm-opt
+       for a release, in the dev profile otherwise, with the features Rust's
+       wasm target uses by default, as Raft's page is. -->
+  
+<script type="module">
+import init, * as bindings from '/ibft-page-b35300a7e5476059.js';
+
+const wasm = await init({ module_or_path: '/ibft-page-480ae79854f197f7_bg.wasm' });
+
+
+window.wasmBindings = bindings;
+
+
+dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
+
+</script>
+  <style>
+    html, body { margin: 0; height: 100%; overflow: hidden; background: #1b1b1b; }
+    canvas#ibft { display: block; width: 100%; height: 100%; }
+  </style>
+<link rel="modulepreload" href="/ibft-page-b35300a7e5476059.js" crossorigin="anonymous" integrity="sha384-5EcfJkethvDlrJwc5A9yspu2Wbc5EA4ucVNyXfSuv4VUpE81pry2pQ0uLxg7yFJA"><link rel="preload" href="/ibft-page-480ae79854f197f7_bg.wasm" crossorigin="anonymous" integrity="sha384-jTsG+dHuZYNODhMcEfEOebjeo/YA/bHdwH8eGeXDhU9h+3bPURc31dZvFV/f7Rkj" as="fetch" type="application/wasm"></head>
+<body>
+  <canvas id="ibft"></canvas>
+  <noscript>
+    <p>IBFT in a page: a real Rust IBFT implementation running in your browser -- dynamic
+       validator sets, snapshots, liars, fault injection, and partitions you draw with the
+       mouse, time from a thousandth of real time to four times it, and runs you can export
+       and replay. It needs JavaScript and WebAssembly.</p>
+  </noscript>
+</body>
+</html>
