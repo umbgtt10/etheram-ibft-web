@@ -659,7 +659,7 @@ Used by:
   - node 0.1.0
   - recovery 0.1.0
   - security 0.1.0
-  - simulated-deployment 0.2.0
+  - simulated-deployment 0.3.0
   - transactions 0.1.0
   - types 0.1.0
   - validation 0.1.0
