@@ -637,7 +637,6 @@ Used by:
   - etheram-cache-memory 0.1.0
   - etheram-client-memory 0.1.0
   - etheram-sim 0.1.0
-  - etheram-soak 0.1.0
   - etheram-storage-memory 0.1.0
   - etheram-storage-schema 0.1.0
   - etheram-timer-memory 0.1.0
@@ -646,6 +645,8 @@ Used by:
   - consensus 0.1.0
   - discovery 0.1.0
   - evm 0.1.0
+  - execution 0.1.0
+  - fleet-credentials 0.1.0
   - ibft-beggar 0.1.0
   - ibft-cartel 0.1.0
   - ibft-codec 0.1.0
@@ -653,11 +654,14 @@ Used by:
   - ibft-faction 0.1.0
   - ibft-observers 0.1.0
   - ibft-padrino 0.1.0
+  - ibft-store 0.1.0
   - kernel 0.1.0
   - node-assembly 0.1.0
   - node-infra 0.1.0
   - node 0.1.0
+  - recovery-port 0.1.0
   - recovery 0.1.0
+  - runtime 0.1.0
   - security 0.1.0
   - simulated-deployment 0.3.0
   - transactions 0.1.0
