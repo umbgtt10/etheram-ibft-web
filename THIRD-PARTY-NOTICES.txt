@@ -656,6 +656,7 @@ Used by:
   - ibft-padrino 0.1.0
   - ibft-store 0.1.0
   - kernel 0.1.0
+  - membership 0.1.0
   - node-assembly 0.1.0
   - node-infra 0.1.0
   - node 0.1.0
