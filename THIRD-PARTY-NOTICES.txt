@@ -665,8 +665,10 @@ Used by:
   - runtime 0.1.0
   - security 0.1.0
   - simulated-deployment 0.3.0
+  - transactions-port 0.1.0
   - transactions 0.1.0
   - types 0.1.0
+  - validation-port 0.1.0
   - validation 0.1.0
 --------------------------------------------------------------------------------
 Apache License
