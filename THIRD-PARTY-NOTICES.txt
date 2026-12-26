@@ -640,7 +640,6 @@ Used by:
   - etheram-storage-memory 0.1.0
   - etheram-storage-schema 0.1.0
   - etheram-timer-memory 0.1.0
-  - etheram-transport-codec 0.1.0
   - clients 0.1.0
   - consensus 0.1.0
   - discovery 0.1.0
