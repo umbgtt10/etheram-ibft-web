@@ -663,7 +663,7 @@ Used by:
   - recovery 0.1.0
   - runtime 0.1.0
   - security 0.1.0
-  - simulated-deployment 0.3.0
+  - simulated-deployment 0.4.0
   - transactions-port 0.1.0
   - transactions 0.1.0
   - types 0.1.0
