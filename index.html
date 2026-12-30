@@ -20,9 +20,9 @@
        wasm target uses by default, as Raft's page is. -->
   
 <script type="module">
-import init, * as bindings from '/ibft-page-a1dc71a43eda0d00.js';
+import init, * as bindings from '/ibft-page-b89a2a1623677af4.js';
 
-const wasm = await init({ module_or_path: '/ibft-page-f311de4fabf79186_bg.wasm' });
+const wasm = await init({ module_or_path: '/ibft-page-817c8eab5de9ad66_bg.wasm' });
 
 
 window.wasmBindings = bindings;
@@ -35,7 +35,7 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
     html, body { margin: 0; height: 100%; overflow: hidden; background: #1b1b1b; }
     canvas#ibft { display: block; width: 100%; height: 100%; }
   </style>
-<link rel="modulepreload" href="/ibft-page-a1dc71a43eda0d00.js" crossorigin="anonymous" integrity="sha384-QEfWxRheofIOj2gUikUemG0ExOVfGqOmuh86sNvzlILY7XSXOBbY+RVyfolB+wA9"><link rel="preload" href="/ibft-page-f311de4fabf79186_bg.wasm" crossorigin="anonymous" integrity="sha384-h1AIJy8BKuRbpx5Vv7wN4vZ2oiW4cNYbj4UNVcGiKumT31gQ0Q9+Eup7JN8xaRAz" as="fetch" type="application/wasm"></head>
+<link rel="modulepreload" href="/ibft-page-b89a2a1623677af4.js" crossorigin="anonymous" integrity="sha384-UP/hcM2TiZ2zsaOtTzxipIiYrhpA5Sbjc2V9XCDMvK06WqzWPEAIFkCsR1J7K4Sz"><link rel="preload" href="/ibft-page-817c8eab5de9ad66_bg.wasm" crossorigin="anonymous" integrity="sha384-2L66C5tO675sOs9o2Wf6mzz1q1vuGPxC7CxZg+T4tmb0YtVcu8NFfnMv+wCHqUSj" as="fetch" type="application/wasm"></head>
 <body>
   <canvas id="ibft"></canvas>
   <noscript>
